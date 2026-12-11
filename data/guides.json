@@ -1,0 +1,157 @@
+[
+  {
+    "id": "blender-3d",
+    "title": "Blender 3D",
+    "pdf": "pdf-guides/blender-3d.pdf"
+  },
+  {
+    "id": "chatgpt",
+    "title": "Chatgpt",
+    "pdf": "pdf-guides/chatgpt.pdf"
+  },
+  {
+    "id": "claude",
+    "title": "Claude",
+    "pdf": "pdf-guides/claude.pdf"
+  },
+  {
+    "id": "dalle-chatgpt",
+    "title": "Dalle Chatgpt",
+    "pdf": "pdf-guides/dalle-chatgpt.pdf"
+  },
+  {
+    "id": "editing-after-effects",
+    "title": "Editing After Effects",
+    "pdf": "pdf-guides/editing-after-effects.pdf"
+  },
+  {
+    "id": "editing-alight-motion",
+    "title": "Editing Alight Motion",
+    "pdf": "pdf-guides/editing-alight-motion.pdf"
+  },
+  {
+    "id": "editing-canva-video",
+    "title": "Editing Canva Video",
+    "pdf": "pdf-guides/editing-canva-video.pdf"
+  },
+  {
+    "id": "editing-capcut",
+    "title": "Editing Capcut",
+    "pdf": "pdf-guides/editing-capcut.pdf"
+  },
+  {
+    "id": "editing-davinci-resolve",
+    "title": "Editing Davinci Resolve",
+    "pdf": "pdf-guides/editing-davinci-resolve.pdf"
+  },
+  {
+    "id": "editing-filmora",
+    "title": "Editing Filmora",
+    "pdf": "pdf-guides/editing-filmora.pdf"
+  },
+  {
+    "id": "editing-inshot",
+    "title": "Editing Inshot",
+    "pdf": "pdf-guides/editing-inshot.pdf"
+  },
+  {
+    "id": "editing-kinemaster",
+    "title": "Editing Kinemaster",
+    "pdf": "pdf-guides/editing-kinemaster.pdf"
+  },
+  {
+    "id": "editing-lightroom-mobile",
+    "title": "Editing Lightroom Mobile",
+    "pdf": "pdf-guides/editing-lightroom-mobile.pdf"
+  },
+  {
+    "id": "editing-photopea",
+    "title": "Editing Photopea",
+    "pdf": "pdf-guides/editing-photopea.pdf"
+  },
+  {
+    "id": "editing-premiere-pro",
+    "title": "Editing Premiere Pro",
+    "pdf": "pdf-guides/editing-premiere-pro.pdf"
+  },
+  {
+    "id": "editing-vn",
+    "title": "Editing Vn",
+    "pdf": "pdf-guides/editing-vn.pdf"
+  },
+  {
+    "id": "flux",
+    "title": "Flux",
+    "pdf": "pdf-guides/flux.pdf"
+  },
+  {
+    "id": "gemini",
+    "title": "Gemini",
+    "pdf": "pdf-guides/gemini.pdf"
+  },
+  {
+    "id": "google-veo",
+    "title": "Google Veo",
+    "pdf": "pdf-guides/google-veo.pdf"
+  },
+  {
+    "id": "hailuo-minimax",
+    "title": "Hailuo Minimax",
+    "pdf": "pdf-guides/hailuo-minimax.pdf"
+  },
+  {
+    "id": "ideogram",
+    "title": "Ideogram",
+    "pdf": "pdf-guides/ideogram.pdf"
+  },
+  {
+    "id": "kling-ai",
+    "title": "Kling Ai",
+    "pdf": "pdf-guides/kling-ai.pdf"
+  },
+  {
+    "id": "leonardo-ai",
+    "title": "Leonardo Ai",
+    "pdf": "pdf-guides/leonardo-ai.pdf"
+  },
+  {
+    "id": "luma-dream-machine",
+    "title": "Luma Dream Machine",
+    "pdf": "pdf-guides/luma-dream-machine.pdf"
+  },
+  {
+    "id": "midjourney",
+    "title": "Midjourney",
+    "pdf": "pdf-guides/midjourney.pdf"
+  },
+  {
+    "id": "nano-banana-gemini",
+    "title": "Nano Banana Gemini",
+    "pdf": "pdf-guides/nano-banana-gemini.pdf"
+  },
+  {
+    "id": "pika",
+    "title": "Pika",
+    "pdf": "pdf-guides/pika.pdf"
+  },
+  {
+    "id": "pixverse",
+    "title": "Pixverse",
+    "pdf": "pdf-guides/pixverse.pdf"
+  },
+  {
+    "id": "runway",
+    "title": "Runway",
+    "pdf": "pdf-guides/runway.pdf"
+  },
+  {
+    "id": "sora",
+    "title": "Sora",
+    "pdf": "pdf-guides/sora.pdf"
+  },
+  {
+    "id": "stable-diffusion",
+    "title": "Stable Diffusion",
+    "pdf": "pdf-guides/stable-diffusion.pdf"
+  }
+]

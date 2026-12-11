@@ -1,0 +1,562 @@
+[
+  {
+    "id": "c1-l1",
+    "course_id": "c1",
+    "order": 1,
+    "title": "Video Editing (CapCut) — Introduction & setup",
+    "duration_mins": 15,
+    "video_url": "",
+    "is_free": true,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c1-l2",
+    "course_id": "c1",
+    "order": 2,
+    "title": "Video Editing (CapCut) — Core workflow — step by step",
+    "duration_mins": 45,
+    "video_url": "",
+    "is_free": false,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c1-l3",
+    "course_id": "c1",
+    "order": 3,
+    "title": "Video Editing (CapCut) — Pro tips & common mistakes",
+    "duration_mins": 30,
+    "video_url": "",
+    "is_free": false,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c1-l4",
+    "course_id": "c1",
+    "order": 4,
+    "title": "Video Editing (CapCut) — Final project — practice",
+    "duration_mins": 30,
+    "video_url": "",
+    "is_free": false,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c2-l1",
+    "course_id": "c2",
+    "order": 1,
+    "title": "Vlogging — Introduction & setup",
+    "duration_mins": 15,
+    "video_url": "",
+    "is_free": true,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c2-l2",
+    "course_id": "c2",
+    "order": 2,
+    "title": "Vlogging — Core workflow — step by step",
+    "duration_mins": 45,
+    "video_url": "",
+    "is_free": false,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c2-l3",
+    "course_id": "c2",
+    "order": 3,
+    "title": "Vlogging — Pro tips & common mistakes",
+    "duration_mins": 30,
+    "video_url": "",
+    "is_free": false,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c2-l4",
+    "course_id": "c2",
+    "order": 4,
+    "title": "Vlogging — Final project — practice",
+    "duration_mins": 30,
+    "video_url": "",
+    "is_free": false,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c3-l1",
+    "course_id": "c3",
+    "order": 1,
+    "title": "Motion Graphics (Alight Motion) — Introduction & setup",
+    "duration_mins": 15,
+    "video_url": "",
+    "is_free": true,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c3-l2",
+    "course_id": "c3",
+    "order": 2,
+    "title": "Motion Graphics (Alight Motion) — Core workflow — step by step",
+    "duration_mins": 45,
+    "video_url": "",
+    "is_free": false,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c3-l3",
+    "course_id": "c3",
+    "order": 3,
+    "title": "Motion Graphics (Alight Motion) — Pro tips & common mistakes",
+    "duration_mins": 30,
+    "video_url": "",
+    "is_free": false,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c3-l4",
+    "course_id": "c3",
+    "order": 4,
+    "title": "Motion Graphics (Alight Motion) — Final project — practice",
+    "duration_mins": 30,
+    "video_url": "",
+    "is_free": false,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c4-l1",
+    "course_id": "c4",
+    "order": 1,
+    "title": "Graphic Design — Introduction & setup",
+    "duration_mins": 15,
+    "video_url": "",
+    "is_free": true,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c4-l2",
+    "course_id": "c4",
+    "order": 2,
+    "title": "Graphic Design — Core workflow — step by step",
+    "duration_mins": 45,
+    "video_url": "",
+    "is_free": false,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c4-l3",
+    "course_id": "c4",
+    "order": 3,
+    "title": "Graphic Design — Pro tips & common mistakes",
+    "duration_mins": 30,
+    "video_url": "",
+    "is_free": false,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c4-l4",
+    "course_id": "c4",
+    "order": 4,
+    "title": "Graphic Design — Final project — practice",
+    "duration_mins": 30,
+    "video_url": "",
+    "is_free": false,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c5-l1",
+    "course_id": "c5",
+    "order": 1,
+    "title": "AI Tools for Creators — Introduction & setup",
+    "duration_mins": 15,
+    "video_url": "",
+    "is_free": true,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c5-l2",
+    "course_id": "c5",
+    "order": 2,
+    "title": "AI Tools for Creators — Core workflow — step by step",
+    "duration_mins": 45,
+    "video_url": "",
+    "is_free": false,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c5-l3",
+    "course_id": "c5",
+    "order": 3,
+    "title": "AI Tools for Creators — Pro tips & common mistakes",
+    "duration_mins": 30,
+    "video_url": "",
+    "is_free": false,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c5-l4",
+    "course_id": "c5",
+    "order": 4,
+    "title": "AI Tools for Creators — Final project — practice",
+    "duration_mins": 30,
+    "video_url": "",
+    "is_free": false,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c6-l1",
+    "course_id": "c6",
+    "order": 1,
+    "title": "Research & Resources — Introduction & setup",
+    "duration_mins": 15,
+    "video_url": "",
+    "is_free": true,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c6-l2",
+    "course_id": "c6",
+    "order": 2,
+    "title": "Research & Resources — Core workflow — step by step",
+    "duration_mins": 45,
+    "video_url": "",
+    "is_free": false,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c6-l3",
+    "course_id": "c6",
+    "order": 3,
+    "title": "Research & Resources — Pro tips & common mistakes",
+    "duration_mins": 30,
+    "video_url": "",
+    "is_free": false,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c6-l4",
+    "course_id": "c6",
+    "order": 4,
+    "title": "Research & Resources — Final project — practice",
+    "duration_mins": 30,
+    "video_url": "",
+    "is_free": false,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c7-l1",
+    "course_id": "c7",
+    "order": 1,
+    "title": "Thumbnail Design — Introduction & setup",
+    "duration_mins": 15,
+    "video_url": "",
+    "is_free": true,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c7-l2",
+    "course_id": "c7",
+    "order": 2,
+    "title": "Thumbnail Design — Core workflow — step by step",
+    "duration_mins": 45,
+    "video_url": "",
+    "is_free": false,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c7-l3",
+    "course_id": "c7",
+    "order": 3,
+    "title": "Thumbnail Design — Pro tips & common mistakes",
+    "duration_mins": 30,
+    "video_url": "",
+    "is_free": false,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c7-l4",
+    "course_id": "c7",
+    "order": 4,
+    "title": "Thumbnail Design — Final project — practice",
+    "duration_mins": 30,
+    "video_url": "",
+    "is_free": false,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c8-l1",
+    "course_id": "c8",
+    "order": 1,
+    "title": "Color Grading — Introduction & setup",
+    "duration_mins": 15,
+    "video_url": "",
+    "is_free": true,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c8-l2",
+    "course_id": "c8",
+    "order": 2,
+    "title": "Color Grading — Core workflow — step by step",
+    "duration_mins": 45,
+    "video_url": "",
+    "is_free": false,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c8-l3",
+    "course_id": "c8",
+    "order": 3,
+    "title": "Color Grading — Pro tips & common mistakes",
+    "duration_mins": 30,
+    "video_url": "",
+    "is_free": false,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c8-l4",
+    "course_id": "c8",
+    "order": 4,
+    "title": "Color Grading — Final project — practice",
+    "duration_mins": 30,
+    "video_url": "",
+    "is_free": false,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c9-l1",
+    "course_id": "c9",
+    "order": 1,
+    "title": "Sound Design & Audio — Introduction & setup",
+    "duration_mins": 15,
+    "video_url": "",
+    "is_free": true,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c9-l2",
+    "course_id": "c9",
+    "order": 2,
+    "title": "Sound Design & Audio — Core workflow — step by step",
+    "duration_mins": 45,
+    "video_url": "",
+    "is_free": false,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c9-l3",
+    "course_id": "c9",
+    "order": 3,
+    "title": "Sound Design & Audio — Pro tips & common mistakes",
+    "duration_mins": 30,
+    "video_url": "",
+    "is_free": false,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c9-l4",
+    "course_id": "c9",
+    "order": 4,
+    "title": "Sound Design & Audio — Final project — practice",
+    "duration_mins": 30,
+    "video_url": "",
+    "is_free": false,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c10-l1",
+    "course_id": "c10",
+    "order": 1,
+    "title": "Shorts/Reels Strategy — Introduction & setup",
+    "duration_mins": 15,
+    "video_url": "",
+    "is_free": true,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c10-l2",
+    "course_id": "c10",
+    "order": 2,
+    "title": "Shorts/Reels Strategy — Core workflow — step by step",
+    "duration_mins": 45,
+    "video_url": "",
+    "is_free": false,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c10-l3",
+    "course_id": "c10",
+    "order": 3,
+    "title": "Shorts/Reels Strategy — Pro tips & common mistakes",
+    "duration_mins": 30,
+    "video_url": "",
+    "is_free": false,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c10-l4",
+    "course_id": "c10",
+    "order": 4,
+    "title": "Shorts/Reels Strategy — Final project — practice",
+    "duration_mins": 30,
+    "video_url": "",
+    "is_free": false,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c11-l1",
+    "course_id": "c11",
+    "order": 1,
+    "title": "AI Video Generation — Introduction & setup",
+    "duration_mins": 15,
+    "video_url": "",
+    "is_free": true,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c11-l2",
+    "course_id": "c11",
+    "order": 2,
+    "title": "AI Video Generation — Core workflow — step by step",
+    "duration_mins": 45,
+    "video_url": "",
+    "is_free": false,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c11-l3",
+    "course_id": "c11",
+    "order": 3,
+    "title": "AI Video Generation — Pro tips & common mistakes",
+    "duration_mins": 30,
+    "video_url": "",
+    "is_free": false,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c11-l4",
+    "course_id": "c11",
+    "order": 4,
+    "title": "AI Video Generation — Final project — practice",
+    "duration_mins": 30,
+    "video_url": "",
+    "is_free": false,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c12-l1",
+    "course_id": "c12",
+    "order": 1,
+    "title": "AI Image Prompting — Introduction & setup",
+    "duration_mins": 15,
+    "video_url": "",
+    "is_free": true,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c12-l2",
+    "course_id": "c12",
+    "order": 2,
+    "title": "AI Image Prompting — Core workflow — step by step",
+    "duration_mins": 45,
+    "video_url": "",
+    "is_free": false,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c12-l3",
+    "course_id": "c12",
+    "order": 3,
+    "title": "AI Image Prompting — Pro tips & common mistakes",
+    "duration_mins": 30,
+    "video_url": "",
+    "is_free": false,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c12-l4",
+    "course_id": "c12",
+    "order": 4,
+    "title": "AI Image Prompting — Final project — practice",
+    "duration_mins": 30,
+    "video_url": "",
+    "is_free": false,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c13-l1",
+    "course_id": "c13",
+    "order": 1,
+    "title": "Scriptwriting & Storytelling — Introduction & setup",
+    "duration_mins": 15,
+    "video_url": "",
+    "is_free": true,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c13-l2",
+    "course_id": "c13",
+    "order": 2,
+    "title": "Scriptwriting & Storytelling — Core workflow — step by step",
+    "duration_mins": 45,
+    "video_url": "",
+    "is_free": false,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c13-l3",
+    "course_id": "c13",
+    "order": 3,
+    "title": "Scriptwriting & Storytelling — Pro tips & common mistakes",
+    "duration_mins": 30,
+    "video_url": "",
+    "is_free": false,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c13-l4",
+    "course_id": "c13",
+    "order": 4,
+    "title": "Scriptwriting & Storytelling — Final project — practice",
+    "duration_mins": 30,
+    "video_url": "",
+    "is_free": false,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c14-l1",
+    "course_id": "c14",
+    "order": 1,
+    "title": "Mobile Photography — Introduction & setup",
+    "duration_mins": 15,
+    "video_url": "",
+    "is_free": true,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c14-l2",
+    "course_id": "c14",
+    "order": 2,
+    "title": "Mobile Photography — Core workflow — step by step",
+    "duration_mins": 45,
+    "video_url": "",
+    "is_free": false,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c14-l3",
+    "course_id": "c14",
+    "order": 3,
+    "title": "Mobile Photography — Pro tips & common mistakes",
+    "duration_mins": 30,
+    "video_url": "",
+    "is_free": false,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  },
+  {
+    "id": "c14-l4",
+    "course_id": "c14",
+    "order": 4,
+    "title": "Mobile Photography — Final project — practice",
+    "duration_mins": 30,
+    "video_url": "",
+    "is_free": false,
+    "description": "Lesson video yahan admin add karega. Pehla lesson free hai."
+  }
+]

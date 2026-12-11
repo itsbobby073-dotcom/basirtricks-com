@@ -1,0 +1,366 @@
+[
+  {
+    "name": "Runway",
+    "category": "Video AI",
+    "desc": "پوری creative studio: text-to-video، image-to-video، video edit۔ فلم سازوں کے لیے۔",
+    "bestFor": "AI Video · Video Editing",
+    "url": "https://runwayml.com"
+  },
+  {
+    "name": "ElevenLabs",
+    "category": "Music/Voice",
+    "desc": "حقیقی آواز: متن سے آواز، ڈبنگ اور وائس اوور۔",
+    "bestFor": "Video Editing · Study",
+    "url": "https://elevenlabs.io"
+  },
+  {
+    "name": "Suno",
+    "category": "Music/Voice",
+    "desc": "متن سے پورا گانا: بول + دھن + آواز — ریلز کے لیے۔",
+    "bestFor": "Video Editing",
+    "url": "https://suno.com"
+  },
+  {
+    "name": "Flux (Black Forest Labs)",
+    "category": "Image AI",
+    "desc": "تصویر جنریشن میں حقیقت پسند — چہرہ اور روشنی بہترین۔",
+    "bestFor": "AI Picture · AI Video",
+    "url": "https://blackforestlabs.ai"
+  },
+  {
+    "name": "Midjourney",
+    "category": "Image AI",
+    "desc": "آرٹسٹک، پوسٹر اور اسٹائلائڈیز امیجز — Discord/Web پر۔",
+    "bestFor": "AI Picture",
+    "url": "https://www.midjourney.com"
+  },
+  {
+    "name": "DALL-E (ChatGPT)",
+    "category": "Image AI",
+    "desc": "ChatGPT کے اندر امیج بنائیں — سادہ زبان، صاف نتائج۔",
+    "bestFor": "AI Picture · Study",
+    "url": "https://chatgpt.com"
+  },
+  {
+    "name": "Stable Diffusion",
+    "category": "Image AI",
+    "desc": "اوپن سورس — مقامی/کلاؤڈ پر، مکمل کنٹرول (ControlNet)۔",
+    "bestFor": "AI Picture · AI Video",
+    "url": "https://stability.ai"
+  },
+  {
+    "name": "Ideogram",
+    "category": "Image AI",
+    "desc": "ٹیکسٹ والی امیج (پوسٹر) میں بہترین — الفاظ واضح، غلطی کم۔",
+    "bestFor": "AI Picture",
+    "url": "https://ideogram.ai"
+  },
+  {
+    "name": "Leonardo AI",
+    "category": "Image AI",
+    "desc": "گیم/آرٹ/پورٹریٹ کے لیے تیار ماڈل، مفت ٹائر موجود۔",
+    "bestFor": "AI Picture",
+    "url": "https://leonardo.ai"
+  },
+  {
+    "name": "Nano Banana (Gemini)",
+    "category": "Image AI",
+    "desc": "اپنی فوٹو ایڈٹ — چہرہ، بال اور ایکسپریشن برقرار رکھ کر۔",
+    "bestFor": "AI Picture · Video Editing",
+    "url": "https://gemini.google.com"
+  },
+  {
+    "name": "Adobe Firefly",
+    "category": "Image AI",
+    "desc": "Adobe کا ٹرینڈ ماڈل — Premiere/Photoshop کے اندر، تجارتی استعمال محفوظ۔",
+    "bestFor": "AI Picture · Video Editing",
+    "url": "https://firefly.adobe.com"
+  },
+  {
+    "name": "Google Veo",
+    "category": "Video AI",
+    "desc": "حقیقت پسند، کیمرا موشن اور آواز۔ Realistic B-roll اور سنیمٹک شاٹس کے لیے۔",
+    "bestFor": "AI Video · Video Editing",
+    "url": "https://deepmind.google/technologies/veo"
+  },
+  {
+    "name": "Kling AI",
+    "category": "Video AI",
+    "desc": "لمبے smooth شاٹس، کردار برقرار رکھنے میں مضبوط۔ Image-to-video کے لیے بہترین۔",
+    "bestFor": "AI Video",
+    "url": "https://klingai.com"
+  },
+  {
+    "name": "Pika",
+    "category": "Video AI",
+    "desc": "اسٹائلائڈیز اور ایفیکٹ ٹرانزیشن، تیز تجربات کے لیے۔",
+    "bestFor": "AI Video · Video Editing",
+    "url": "https://pika.art"
+  },
+  {
+    "name": "Luma Dream Machine",
+    "category": "Video AI",
+    "desc": "سنیمٹک موشن، smooth کیمرا — پرانے ستارے کا نیا ورژن۔",
+    "bestFor": "AI Video",
+    "url": "https://lumalabs.ai"
+  },
+  {
+    "name": "Hailuo (MiniMax)",
+    "category": "Video AI",
+    "desc": "حقیقی چہرے اور حرکت، مفت کریڈٹ کے ساتھ شروع کرنے کے لیے۔",
+    "bestFor": "AI Video",
+    "url": "https://hailuoai.video"
+  },
+  {
+    "name": "PixVerse",
+    "category": "Video AI",
+    "desc": "ایفیکٹ والی ویڈیو، ٹرانزیشن اور کالج ایڈٹنگ کے لیے۔",
+    "bestFor": "AI Video · Video Editing",
+    "url": "https://pixverse.ai"
+  },
+  {
+    "name": "Sora",
+    "category": "Video AI",
+    "desc": "OpenAI کا ماڈل: لمبی سنیمٹک کلپ — رسمی رسائی، انتظار فہرست۔",
+    "bestFor": "AI Video",
+    "url": "https://openai.com/sora"
+  },
+  {
+    "name": "Perplexity",
+    "category": "Chat AI",
+    "desc": "جواب کے ساتھ سورس لنکس — ریسرچ کے لیے بہترین۔",
+    "bestFor": "Research · Study",
+    "url": "https://www.perplexity.ai"
+  },
+  {
+    "name": "Grok (xAI)",
+    "category": "Chat AI",
+    "desc": "X/Twitter میں بنا AI — تازہ ترین خبریں اور مزاحیہ سٹائل۔",
+    "bestFor": "Research · Study",
+    "url": "https://grok.com"
+  },
+  {
+    "name": "DeepSeek",
+    "category": "Chat AI",
+    "desc": "مضبوط کوڈنگ اور ریاضی — مفت میں تیز ماڈل۔",
+    "bestFor": "Study · Research",
+    "url": "https://www.deepseek.com"
+  },
+  {
+    "name": "NotebookLM",
+    "category": "Chat AI",
+    "desc": "اپنے نوٹس/فائلیں AI سے پوچھیں — پذورام بھی بناتا ہے۔",
+    "bestFor": "Study · Research",
+    "url": "https://notebooklm.google.com"
+  },
+  {
+    "name": "Llama (Meta)",
+    "category": "Chat AI",
+    "desc": "اوپن سورس AI — مفت، ڈیولپرز اور کمپیوٹر پر چلتا ہے۔",
+    "bestFor": "Study · Research",
+    "url": "https://www.llama.com"
+  },
+  {
+    "name": "ChatGPT",
+    "category": "Chat AI",
+    "desc": "اسکرپٹ، ہک، پرامپٹ، تحقیق — روز مرہ کام کی ہیلپر۔",
+    "bestFor": "Study · Research · Whole (Sab)",
+    "url": "https://chatgpt.com"
+  },
+  {
+    "name": "Claude",
+    "category": "Chat AI",
+    "desc": "لمبی اسکرپٹ، وثیق لکھائی اور تجزیہ — دستاویزی کام کے لیے۔",
+    "bestFor": "Study · Research · Whole (Sab)",
+    "url": "https://claude.ai"
+  },
+  {
+    "name": "Gemini",
+    "category": "Chat AI",
+    "desc": "ریسرچ، اسکرپٹ اور AI ویڈیو/امیج کا آل ان ون — مفت ٹائر۔",
+    "bestFor": "Study · Research · AI Picture · AI Video · Whole (Sab)",
+    "url": "https://gemini.google.com"
+  },
+  {
+    "name": "Microsoft Copilot",
+    "category": "Chat AI",
+    "desc": "ونڈوز، Office اور براؤزر میں بنا ہوا AI اسسٹنٹ۔",
+    "bestFor": "Study · Research · Whole (Sab)",
+    "url": "https://copilot.microsoft.com"
+  },
+  {
+    "name": "ElevenLabs Voice",
+    "category": "Voice AI",
+    "desc": "متن سے حقیقی آواز: وائس اوور، ڈبنگ، ایکسپریشن کنٹرول۔",
+    "bestFor": "AI Voice · Video Editing",
+    "url": "https://elevenlabs.io"
+  },
+  {
+    "name": "OpenAI TTS",
+    "category": "Voice AI",
+    "desc": "ChatGPT والی آواز: API اور ایپس میں وائس اوور۔",
+    "bestFor": "AI Voice · Study",
+    "url": "https://platform.openai.com"
+  },
+  {
+    "name": "Narakeet",
+    "category": "Voice AI",
+    "desc": "اردو/انگریزی وائس اوور آن لائن — بغیر انسٹال۔",
+    "bestFor": "AI Voice · Video Editing",
+    "url": "https://www.narakeet.com"
+  },
+  {
+    "name": "Suno",
+    "category": "Music AI",
+    "desc": "متن سے پورا گانا: بول + دھن + آواز۔",
+    "bestFor": "AI Music · Video Editing",
+    "url": "https://suno.com"
+  },
+  {
+    "name": "Udio",
+    "category": "Music AI",
+    "desc": "Udio — گانا بنانے کا دوسرا مضبوط آپشن، ویڈیو بیٹ بھی۔",
+    "bestFor": "AI Music",
+    "url": "https://www.udio.com"
+  },
+  {
+    "name": "Soundraw",
+    "category": "Music AI",
+    "desc": "ویڈیو کے لیے مفت بیک گراؤنڈ میوزک — موڈ چنیں، AI بنائے۔",
+    "bestFor": "AI Music · Video Editing",
+    "url": "https://soundraw.io"
+  },
+  {
+    "name": "Ideogram Thumbnail",
+    "category": "Thumbnail AI",
+    "desc": "ٹیکسٹ والی تھمب نیل: بڑے الفاظ، صاف اسپیلنگ۔",
+    "bestFor": "Thumbnail · AI Picture",
+    "url": "https://ideogram.ai"
+  },
+  {
+    "name": "Thumbly",
+    "category": "Thumbnail AI",
+    "desc": "تھمب نیل آئیڈیا سے مکمل ڈیزائن — عنوان لکھیں، تھمب نیل پائیں۔",
+    "bestFor": "Thumbnail",
+    "url": "https://www.thumbly.ai"
+  },
+  {
+    "name": "Canva AI Thumbnail",
+    "category": "Thumbnail AI",
+    "desc": "Canva میں آسان تھمب نیل: ٹیمپلیٹ + AI امیج۔",
+    "bestFor": "Thumbnail · AI Picture",
+    "url": "https://www.canva.com"
+  },
+  {
+    "name": "CapCut",
+    "category": "Shorts AI",
+    "desc": "Phone سے مکمل ریلز: ایڈٹ، کیپشن، ٹیمپلیٹ۔",
+    "bestFor": "Shorts · Video Editing",
+    "url": "https://www.capcut.com"
+  },
+  {
+    "name": "Opus Clip",
+    "category": "Shorts AI",
+    "desc": "لمبی ویڈیو سے خودکار شاٹس: لمبی کلپ → 10 ریلز۔",
+    "bestFor": "Shorts",
+    "url": "https://www.opus.pro"
+  },
+  {
+    "name": "Vizard AI",
+    "category": "Shorts AI",
+    "desc": "ویڈیو سے Shorts خود بنائیں: لنک لگائیں، ریلز پائیں۔",
+    "bestFor": "Shorts",
+    "url": "https://vizard.ai"
+  },
+  {
+    "name": "ChatGPT Search",
+    "category": "Search AI",
+    "desc": "ChatGPT کے اندر تازہ ویب سرچ — جواب کے ساتھ لنکس۔",
+    "bestFor": "Search · Research",
+    "url": "https://chatgpt.com"
+  },
+  {
+    "name": "You.com",
+    "category": "Search AI",
+    "desc": "AI سرچ: ویب، ویڈیو، سوشل — ایک جگہ جواب۔",
+    "bestFor": "Search · Study",
+    "url": "https://you.com"
+  },
+  {
+    "name": "Phind",
+    "category": "Search AI",
+    "desc": "ڈیولپر اور اسٹوڈنٹ سرچ: کوڈ اور ریسرچ لنکس کے ساتھ۔",
+    "bestFor": "Search · Study",
+    "url": "https://www.phind.com"
+  },
+  {
+    "name": "MrBeast",
+    "category": "",
+    "desc": "بڑے stakes پہلے سیکنڈ میں، تیز pacing اور مسلسل progress updates۔ کیا سیکھیں: premise ایک line میں کہیں۔",
+    "bestFor": "",
+    "url": "https://www.youtube.com/@MrBeast"
+  },
+  {
+    "name": "Dhruv Rathee",
+    "category": "",
+    "desc": "صاف structure، maps اور graphics کے ساتھ بڑے topics آسان زبان میں۔ کیا سیکھیں: script لکھتے وقت graphics plan کریں۔",
+    "bestFor": "",
+    "url": "https://www.youtube.com/@dhruvrathee"
+  },
+  {
+    "name": "Johnny Harris",
+    "category": "",
+    "desc": "Research، archive footage اور سفر — curiosity-led narration۔ کیا سیکھیں: اپنی research process دکھائیں، trust بنتا ہے۔",
+    "bestFor": "",
+    "url": "https://www.youtube.com/@johnnyharris"
+  },
+  {
+    "name": "Nitish Rajput",
+    "category": "",
+    "desc": "پرسکون narration، بڑا سوال اور step-by-step تحقیق۔ کیا سیکھیں: complex topic کو story بنائیں — سوال، پس منظر، twist، نتیجہ۔",
+    "bestFor": "",
+    "url": "https://www.youtube.com/@NitishRajput"
+  },
+  {
+    "name": "Runway",
+    "category": "",
+    "desc": "AI video tools کے بہترین examples — style اور motion سیکھیں۔",
+    "bestFor": "",
+    "url": "https://www.youtube.com/runwayml?sub_confirmation=1"
+  },
+  {
+    "name": "Kling AI",
+    "category": "",
+    "desc": "AI video generation کے official examples اور tutorials۔",
+    "bestFor": "",
+    "url": "https://www.youtube.com/@Kling_ai"
+  },
+  {
+    "name": "CapCut",
+    "category": "",
+    "desc": "Editing tools کے official tutorials — keyframes، effects اور export۔",
+    "bestFor": "",
+    "url": "https://www.youtube.com/@CapCutofficial"
+  },
+  {
+    "name": "Adobe",
+    "category": "",
+    "desc": "Premiere Pro اور Firefly کے official tutorials۔",
+    "bestFor": "",
+    "url": "https://www.youtube.com/c/Adobe"
+  },
+  {
+    "name": "Blackmagic Design",
+    "category": "",
+    "desc": "DaVinci Resolve کے official training videos۔",
+    "bestFor": "",
+    "url": "https://www.youtube.com/c/BlackmagicDesignOfficial"
+  },
+  {
+    "name": "Canva",
+    "category": "",
+    "desc": "Design اور video کے official tutorials۔",
+    "bestFor": "",
+    "url": "https://www.youtube.com/@canva"
+  }
+]

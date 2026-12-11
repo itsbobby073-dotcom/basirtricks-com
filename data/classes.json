@@ -1,0 +1,114 @@
+[
+  {
+    "id": "c1",
+    "num": "01",
+    "title": "Video Editing (CapCut)",
+    "level": "Beginner → Advanced",
+    "tag": "Editing",
+    "desc": "Cut, speed curves, keyframes aur transitions — mobile se professional editing."
+  },
+  {
+    "id": "c2",
+    "num": "02",
+    "title": "Vlogging",
+    "level": "Beginner",
+    "tag": "Content",
+    "desc": "Story-first vlog: hook, shooting aur daily vlog workflow."
+  },
+  {
+    "id": "c3",
+    "num": "03",
+    "title": "Motion Graphics (Alight Motion)",
+    "level": "Beginner → Advanced",
+    "tag": "Motion",
+    "desc": "Text animation, logo motion aur keyframe basics."
+  },
+  {
+    "id": "c4",
+    "num": "04",
+    "title": "Graphic Design",
+    "level": "Beginner",
+    "tag": "Design",
+    "desc": "Poster formula: 1 main element + 3 words + 1 color theme."
+  },
+  {
+    "id": "c5",
+    "num": "05",
+    "title": "AI Tools for Creators",
+    "level": "AI",
+    "tag": "AI",
+    "desc": "Creator ke liye best AI tools — kab kaunsa use karein."
+  },
+  {
+    "id": "c6",
+    "num": "06",
+    "title": "Research & Resources",
+    "level": "Beginner",
+    "tag": "Research",
+    "desc": "Free sources, official channels aur research workflow."
+  },
+  {
+    "id": "c7",
+    "num": "07",
+    "title": "Thumbnail Design",
+    "level": "Intermediate",
+    "tag": "Design",
+    "desc": "1 face + 1 focal + 1-3 words — CTR barhane wale thumbnails."
+  },
+  {
+    "id": "c8",
+    "num": "08",
+    "title": "Color Grading",
+    "level": "Intermediate",
+    "tag": "Editing",
+    "desc": "Exposure, contrast aur ek consistent look."
+  },
+  {
+    "id": "c9",
+    "num": "09",
+    "title": "Sound Design & Audio",
+    "level": "Intermediate",
+    "tag": "Audio",
+    "desc": "Saaf aawaz, noise control aur music balance."
+  },
+  {
+    "id": "c10",
+    "num": "10",
+    "title": "Shorts/Reels Strategy",
+    "level": "AI / Growth",
+    "tag": "Growth",
+    "desc": "1-second hook, 15-30s structure aur daily posting."
+  },
+  {
+    "id": "c11",
+    "num": "11",
+    "title": "AI Video Generation",
+    "level": "AI",
+    "tag": "AI Video",
+    "desc": "Image-to-Video workflow: strong still se shuru karein."
+  },
+  {
+    "id": "c12",
+    "num": "12",
+    "title": "AI Image Prompting",
+    "level": "AI",
+    "tag": "AI Image",
+    "desc": "Prompt formula: subject + scene + light + camera + style + format."
+  },
+  {
+    "id": "c13",
+    "num": "13",
+    "title": "Scriptwriting & Storytelling",
+    "level": "Intermediate",
+    "tag": "Writing",
+    "desc": "Hook + promise + 3 points + result — bolne wali script."
+  },
+  {
+    "id": "c14",
+    "num": "14",
+    "title": "Mobile Photography",
+    "level": "Beginner",
+    "tag": "Photo",
+    "desc": "Light, grid aur single focus — phone se behtar photos."
+  }
+]

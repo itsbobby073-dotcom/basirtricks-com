@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root { color-scheme: dark; }
+body { background:#0d0518; color:#f1eaff; font-family: ui-sans-system, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+.glass { background: rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.10); backdrop-filter: blur(10px); }
+.orb { background: radial-gradient(ellipse at 30% 30%, #e879f9, #7c3aed 55%, #2d1b4e); }
+.no-scrollbar::-webkit-scrollbar{display:none}
+.no-scrollbar{scrollbar-width:none}

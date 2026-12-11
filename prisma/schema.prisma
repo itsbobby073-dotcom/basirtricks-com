@@ -1,0 +1,191 @@
+// BasirTricks.com — Prisma schema (Phase 1 scaffold)
+// DB = PostgreSQL (Supabase / Neon). DIRECT_URL used by prisma migrate.
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+enum Role {
+  user
+  admin
+}
+
+enum MessageRole {
+  user
+  assistant
+  system
+}
+
+model Profile {
+  id                 String   @id @db.Uuid
+  email              String?
+  displayName        String?
+  phone              String?
+  role               Role     @default(user)
+  preferredLanguage  String   @default("roman_urdu")
+  createdAt          DateTime @default(now())
+  updatedAt          DateTime @updatedAt
+  conversations      Conversation[]
+  memories           Memory[]
+  usageLogs          AiUsageLog[]
+  progress LessonProgress[]
+  registrations LiveRegistration[]
+  @@map("profiles")
+}
+
+model Course {
+  id          String   @id @default(uuid()) @db.Uuid
+  num         String?
+  title       String
+  level       String?
+  description String?
+  category    String?
+  thumbnailUrl String?
+  lessons Lesson[]
+  liveClasses LiveClass[]
+  createdAt   DateTime @default(now())
+  @@map("courses")
+}
+
+model Conversation {
+  id          String    @id @default(uuid()) @db.Uuid
+  userId      String?   @db.Uuid
+  user        Profile?  @relation(fields: [userId], references: [id])
+  title       String?
+  mode        String    @default("full")
+  messages    Message[]
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+  @@index([userId])
+  @@map("conversations")
+}
+
+model Message {
+  id             String      @id @default(uuid()) @db.Uuid
+  conversationId String      @db.Uuid
+  conversation   Conversation @relation(fields: [conversationId], references: [id], onDelete: Cascade)
+  role           MessageRole
+  content        String
+  provider       String?
+  model          String?
+  createdAt      DateTime    @default(now())
+  @@index([conversationId])
+  @@map("messages")
+}
+
+model Memory {
+  id         String   @id @default(uuid()) @db.Uuid
+  userId     String   @db.Uuid
+  user       Profile  @relation(fields: [userId], references: [id], onDelete: Cascade)
+  type       String   @default("other")
+  text       String   @db.VarChar(500)
+  importance Int      @default(1)
+  pinned     Boolean  @default(false)
+  source     String   @default("manual")
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+  @@index([userId])
+  @@index([userId, importance])
+  @@index([updatedAt])
+  @@map("memories")
+}
+
+model AiUsageLog {
+  id           String   @id @default(uuid()) @db.Uuid
+  userId       String?  @db.Uuid
+  user         Profile? @relation(fields: [userId], references: [id], onDelete: SetNull)
+  provider     String
+  model        String?
+  inputTokens  Int?
+  outputTokens Int?
+  status       String?
+  error        String?
+  createdAt    DateTime @default(now())
+  @@index([userId])
+  @@map("ai_usage_logs")
+}
+
+model Lesson {
+  id           String  @id @default(uuid()) @db.Uuid
+  courseId     String  @db.Uuid
+  course       Course  @relation(fields: [courseId], references: [id], onDelete: Cascade)
+  title        String
+  description  String?
+  videoUrl     String?
+  durationMins Int?
+  order        Int     @default(1)
+  isFree       Boolean @default(false)
+  createdAt    DateTime @default(now())
+  progress     LessonProgress[]
+  @@index([courseId])
+  @@map("lessons")
+}
+
+model LessonProgress {
+  id        String   @id @default(uuid()) @db.Uuid
+  userId    String   @db.Uuid
+  user      Profile  @relation(fields: [userId], references: [id], onDelete: Cascade)
+  lessonId  String   @db.Uuid
+  lesson    Lesson   @relation(fields: [lessonId], references: [id], onDelete: Cascade)
+  completed Boolean  @default(false)
+  updatedAt DateTime @updatedAt
+  @@unique([userId, lessonId])
+  @@index([userId])
+  @@map("lesson_progress")
+}
+
+model LiveClass {
+  id            String   @id @default(uuid()) @db.Uuid
+  courseId      String?  @db.Uuid
+  course        Course?  @relation(fields: [courseId], references: [id], onDelete: SetNull)
+  title         String
+  platform      String   @default("Zoom")
+  meetingUrl    String?
+  date          DateTime? @db.Date
+  time          String?
+  timezone      String   @default("Asia/Karachi")
+  status        String   @default("upcoming")
+  recordingUrl  String?
+  createdAt     DateTime @default(now())
+  registrations LiveRegistration[]
+  @@index([courseId])
+  @@map("live_classes")
+}
+
+model LiveRegistration {
+  id          String    @id @default(uuid()) @db.Uuid
+  userId      String    @db.Uuid
+  user        Profile   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  liveClassId String    @db.Uuid
+  liveClass   LiveClass @relation(fields: [liveClassId], references: [id], onDelete: Cascade)
+  createdAt   DateTime  @default(now())
+  @@unique([userId, liveClassId])
+  @@index([userId])
+  @@map("live_registrations")
+}
+
+model Announcement {
+  id        String   @id @default(uuid()) @db.Uuid
+  title     String
+  body      String?
+  createdAt DateTime @default(now())
+  @@map("announcements")
+}
+
+model AiTool {
+  id          String   @id @default(uuid()) @db.Uuid
+  name        String
+  category    String
+  description String?
+  features    String?
+  tutorial    String?
+  link        String?
+  createdAt   DateTime @default(now())
+  @@index([category])
+  @@map("ai_tools")
+}

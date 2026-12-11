@@ -1,0 +1,53 @@
+{
+  "upcoming": [
+    {
+      "id": "lc1",
+      "course_id": "c1",
+      "title": "Video Editing (CapCut) — Live Zoom Class",
+      "date": null,
+      "time": null,
+      "timezone": "Asia/Karachi",
+      "meeting_url": "",
+      "platform": "Zoom",
+      "status": "upcoming",
+      "note": "Date/time admin set karega. Link sirf signed-up students ko WhatsApp par milega."
+    },
+    {
+      "id": "lc2",
+      "course_id": "c5",
+      "title": "AI Tools for Creators — Live Zoom Class",
+      "date": null,
+      "time": null,
+      "timezone": "Asia/Karachi",
+      "meeting_url": "",
+      "platform": "Google Meet",
+      "status": "upcoming",
+      "note": "Date/time admin set karega. Link sirf signed-up students ko WhatsApp par milega."
+    },
+    {
+      "id": "lc3",
+      "course_id": "c3",
+      "title": "Motion Graphics (Alight Motion) — Live Zoom Class",
+      "date": null,
+      "time": null,
+      "timezone": "Asia/Karachi",
+      "meeting_url": "",
+      "platform": "Zoom",
+      "status": "upcoming",
+      "note": "Date/time admin set karega. Link sirf signed-up students ko WhatsApp par milega."
+    }
+  ],
+  "recordings": [],
+  "announcements": [
+    {
+      "id": "a1",
+      "title": "Live class join karne ka tareeqa",
+      "body": "Sign up karo, phir WhatsApp par class ka Zoom/Meet link milta hai. Link kabhi public page par nahi hota."
+    },
+    {
+      "id": "a2",
+      "title": "Guide PDFs",
+      "body": "Har class ki guide PDF free guides section mein available hai."
+    }
+  ]
+}
